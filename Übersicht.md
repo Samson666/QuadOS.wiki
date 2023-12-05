@@ -1,1 +1,1 @@
-## Übersicht über QuadOS :telescope: 
+## Übersicht über QuadOS :mag_right:  

@@ -1,0 +1,1 @@
+[Startvorgang](https://github.com/Samson666/QuadOS/wiki/Startvorgang)

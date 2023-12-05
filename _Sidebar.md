@@ -1,1 +1,0 @@
-[Übersicht](https://github.com/Samson666/QuadOS/wiki/%C3%9Cbersicht)
